@@ -1,0 +1,33 @@
+{
+  "name": "thestaxi",
+  "version": "1.0.0",
+  "description": "Airport, port and city transfers and private tours in Greece with ThesTaxi (LIONTRANSFER M.IKE). Get live fixed prices, prefilled booking links, and book transfers or private tours directly in chat after the user confirms.",
+  "author": {
+    "name": "LIONTRANSFER M.IKE",
+    "email": "info@liontransfer.com",
+    "url": "https://thes.taxi"
+  },
+  "homepage": "https://thes.taxi",
+  "license": "MIT",
+  "keywords": [
+    "greece",
+    "airport transfer",
+    "airport transfers greece",
+    "thessaloniki airport",
+    "athens airport",
+    "halkidiki",
+    "crete",
+    "corfu",
+    "private transfer",
+    "taxi",
+    "private tours",
+    "meteora",
+    "travel",
+    "booking",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "repository": "https://github.com/Liontransfer/thestaxi-mcp-plugin"
+}

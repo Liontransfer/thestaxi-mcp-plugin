@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "thestaxi": {
+      "type": "http",
+      "url": "https://thes.taxi/mcp"
+    }
+  }
+}
